@@ -13,7 +13,7 @@ class PerformanceReporter:
 
     def generate_performance_report(self):
         groups = {}
-        for row in self.data:  # ← вот здесь было self. — теперь исправлено!
+        for row in self.data: 
             pos = row['position']
             perf = row['performance']
             if pos not in groups:
@@ -35,5 +35,5 @@ class PerformanceReporter:
     def print_report(report_data):
         print("position".ljust(30) + "performance")
         print("-" * 45)
-        for item in report_data:  # ← здесь было report_ — теперь исправлено!
+        for item in report_data:
             print(item['position'].ljust(30) + f"{item['performance']:.2f}")
